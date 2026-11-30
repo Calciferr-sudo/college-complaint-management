@@ -155,7 +155,12 @@ function App() {
                 </tbody>
               </table>
             </div>
-            <div className="table-footer"><span>Showing <strong>{complaints.length}</strong> complaint{complaints.length === 1 ? "" : "s"}</span><span>Data is stored securely in your MongoDB database.</span></div>
+           <div className="table-footer">
+            <span>
+              Showing <strong>{complaints.length}</strong> complaint
+                {complaints.length === 1 ? "" : "s"}
+              </span>
+          </div>
           </section>
           <footer className="page-footer">© {new Date().getFullYear()} CampusCare <span>•</span> College Complaint Management System</footer>
         </div>
